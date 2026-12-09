@@ -39,30 +39,12 @@ I build interactive websites, Firebase-powered applications, management systems,
 
 CORE SERVICES & FEATURES
 
-- Free Subdomain & Hosting
-- Code Security & System Security
-- Unlimited Pages
-- User & Admin Panel
-- Unlimited Custom Panel
-- Custom UI & UX Design
-- Login & Sign Up System
-- Custom Features & System
-- Advanced Analytics Dashboard
-- Powerful Custom Dashboard
-- Frontend & Backend + Database
-- Advanced Security (Frontend & Backend-Side + Database)
-- GitHub & Vercel Deployment
-- Custom Functionalities
-- Custom Web Game & Web Application
-- 2D & 3D Model and Java Pixel
-- AI Integration
-- AI Chat Bot
-- API & API Key Integration
-- Real-Time Chat System 
-- Google reCAPTCHA
-- Sound System 
-- Video & Audio Call
-- Android App
+- **Full-Stack Development:** Frontend, Backend & Database Architecture, Custom Functionalities, Unlimited Pages, and Full Web Applications.
+- **UI/UX & Dashboards:** Custom UI/UX Design, User & Admin Panels, Unlimited Custom Panels, Powerful Custom Dashboards, and Advanced Analytics.
+- **Security & Hosting:** Advanced Security (Frontend, Backend & Database), Code & System Security, Google reCAPTCHA, Free Subdomain, Hosting, GitHub & Vercel Deployment.
+- **AI & API Integrations:** AI Integration, AI Chat Bot Development, API & API Key Integrations, and Custom Features.
+- **Communication Systems:** Real-Time Chat System, Video & Audio Calls, Sound System Integrations, and Login/Sign-Up Systems.
+- **Games & Apps:** Custom Web Games, 2D & 3D Modeling, Java Pixel Projects, and Android App Development.
 
 ---
 
@@ -92,21 +74,20 @@ AI & Development Tools
 
 PROFICIENCY & SKILLS
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="35" height="35" style="background-color:#e2e8f0; padding:12px; border-radius:50%; margin: 15px;" title="Python" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="35" height="35" style="background-color:#e2e8f0; padding:12px; border-radius:50%; margin: 15px;" title="C++" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="35" height="35" style="background-color:#e2e8f0; padding:12px; border-radius:50%; margin: 15px;" title="JavaScript" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" width="35" height="35" style="background-color:#e2e8f0; padding:12px; border-radius:50%; margin: 15px;" title="SQL" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/firebase/firebase-plain.svg" width="35" height="35" style="background-color:#e2e8f0; padding:12px; border-radius:50%; margin: 15px;" title="Firebase" />
-  <br>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/supabase/supabase-original.svg" width="35" height="35" style="background-color:#e2e8f0; padding:12px; border-radius:50%; margin: 15px;" title="Supabase" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="35" height="35" style="background-color:#e2e8f0; padding:12px; border-radius:50%; margin: 15px;" title="Git" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" width="35" height="35" style="background-color:#e2e8f0; padding:12px; border-radius:50%; margin: 15px;" title="GitHub" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vercel/vercel-original.svg" width="35" height="35" style="background-color:#e2e8f0; padding:12px; border-radius:50%; margin: 15px;" title="Vercel" />
-  <br>
-  <img src="https://cdn.simpleicons.org/greensock/88CE02" width="35" height="35" style="background-color:#e2e8f0; padding:12px; border-radius:50%; margin: 15px;" title="GSAP" />
-  <img src="https://cdn.simpleicons.org/fastapi/009688" width="35" height="35" style="background-color:#e2e8f0; padding:12px; border-radius:50%; margin: 15px;" title="REST APIs" />
-</p>
+<div align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="35" height="35" style="background-color:#e2e8f0; padding:12px; border-radius:50%;" title="Python" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="35" height="35" style="background-color:#e2e8f0; padding:12px; border-radius:50%;" title="C++" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="35" height="35" style="background-color:#e2e8f0; padding:12px; border-radius:50%;" title="JavaScript" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" width="35" height="35" style="background-color:#e2e8f0; padding:12px; border-radius:50%;" title="SQL" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/firebase/firebase-plain.svg" width="35" height="35" style="background-color:#e2e8f0; padding:12px; border-radius:50%;" title="Firebase" />
+  <br><br>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/supabase/supabase-original.svg" width="35" height="35" style="background-color:#e2e8f0; padding:12px; border-radius:50%;" title="Supabase" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="35" height="35" style="background-color:#e2e8f0; padding:12px; border-radius:50%;" title="Git" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" width="35" height="35" style="background-color:#e2e8f0; padding:12px; border-radius:50%;" title="GitHub" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vercel/vercel-original.svg" width="35" height="35" style="background-color:#e2e8f0; padding:12px; border-radius:50%;" title="Vercel" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/greensock/88CE02" width="35" height="35" style="background-color:#e2e8f0; padding:12px; border-radius:50%;" title="GSAP" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/fastapi/009688" width="35" height="35" style="background-color:#e2e8f0; padding:12px; border-radius:50%;" title="REST APIs" />
+</div>
 
 ---
 
@@ -163,58 +144,6 @@ CURRENTLY LEARNING
   <img src="https://img.shields.io/badge/Data%20Analysis-475569?style=for-the-badge" />
   <img src="https://img.shields.io/badge/TensorFlow%20%2F%20PyTorch-FF6F00?style=for-the-badge" />
 </p>
-
----
-
-Cloud & Integrations
-
-- Firebase Authentication
-- Cloud Firestore
-- Firebase Realtime Database
-- Gemini API & LLM Integrations
-- REST APIs
-- Cloudinary
-
----
-
-WHAT I'VE BEEN BUILDING
-
-**SocialApp**
-A social networking application with user profiles, posts, media sharing, likes, comments, following, messaging, stories, and administrative management.
-
-**All X World**
-A digital app store with application listings, downloads, ratings, likes, dislikes, and admin management.
-
-**HMB**
-A personal and business financial management system for tracking expenses, profit distribution, savings, backups, and business finances.
-
-**Tournament Manager**
-A tournament payout and record management system with custom calculations, monthly records, image attachments, and JSON exports.
-
-**WebKit**
-A collection of digital tools with a Firebase-powered tool management system.
-
-**All X Gaming**
-A gaming platform with game collections, categories, and dynamic game management.
-
-**AI Chatbot Builder**
-A platform for creating customized AI assistants with configurable instructions and AI integrations.
-
-**MR Perfect**
-A portfolio and client management platform featuring project showcases, dynamic pricing, AI assistance, and an administrative dashboard.
-
----
-
-DEVELOPMENT FOCUS
-
-- Responsive UI/UX Design
-- Dynamic Web Applications
-- Real-Time Database Systems
-- Authentication & User Management
-- Secure Backend Integrations
-- AI-Powered Functionality
-- Mobile-First Development
-- Business Automation
 
 ---
 
