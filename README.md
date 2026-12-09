@@ -39,43 +39,30 @@ I build interactive websites, Firebase-powered applications, management systems,
 
 CORE SERVICES & FEATURES
 
-- ✅ Free Subdomain & Hosting
-- ✅ Code Security & System Security
-- ✅ Unlimited Pages
-- ✅ User & Admin Panel
-- ✅ Unlimited Custom Panel
-- ✅ Custom UI & UX Design
-- ✅ Login & Sign Up System
-- ✅ Custom Features & System
-- ✅ Advanced Analytics Dashboard
-- ✅ Powerful Custom Dashboard
-- ✅ Frontend & Backend + Database
-- ✅ Advanced Security (Frontend & Backend-Side + Database)
-- ✅ GitHub & Vercel Deployment
-- ✅ Custom Functionalities
-- ✅ Custom Web Game & Web Application
-- ✅ 2D & 3D Model and Java Pixel
-- ✅ AI Integration
-- ✅ AI Chat Bot
-- ✅ API & API Key Integration
-- ✅ Real-Time Chat System 
-- ✅ Google reCAPTCHA
-- ✅ Sound System 
-- ✅ Video & Audio Call
-- ✅ Android App
-
----
-
-WHAT I BUILD
-
-- Modern Websites & Web Applications
-- Mobile-Friendly Web Apps & APK Projects
-- Firebase-Powered Applications
-- AI-Powered Tools & Chatbots
-- Utility Tools & Productivity Systems
-- Interactive Platforms & Gaming Projects
-- Business & Management Systems
-- Creative Digital Experiences
+- Free Subdomain & Hosting
+- Code Security & System Security
+- Unlimited Pages
+- User & Admin Panel
+- Unlimited Custom Panel
+- Custom UI & UX Design
+- Login & Sign Up System
+- Custom Features & System
+- Advanced Analytics Dashboard
+- Powerful Custom Dashboard
+- Frontend & Backend + Database
+- Advanced Security (Frontend & Backend-Side + Database)
+- GitHub & Vercel Deployment
+- Custom Functionalities
+- Custom Web Game & Web Application
+- 2D & 3D Model and Java Pixel
+- AI Integration
+- AI Chat Bot
+- API & API Key Integration
+- Real-Time Chat System 
+- Google reCAPTCHA
+- Sound System 
+- Video & Audio Call
+- Android App
 
 ---
 
@@ -105,18 +92,35 @@ AI & Development Tools
 
 PROFICIENCY & SKILLS
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-95%25-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/C++-80%25-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-60%25-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+<p align="center">
+  <a href="#" title="Python">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="45" height="45" style="background:#1e293b; padding:12px; border-radius:50%; margin: 10px;" />
+  </a>
+  <a href="#" title="C++">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="45" height="45" style="background:#1e293b; padding:12px; border-radius:50%; margin: 10px;" />
+  </a>
+  <a href="#" title="JavaScript">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="45" height="45" style="background:#1e293b; padding:12px; border-radius:50%; margin: 10px;" />
+  </a>
+  <a href="#" title="SQL">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" width="45" height="45" style="background:#1e293b; padding:12px; border-radius:50%; margin: 10px;" />
+  </a>
+  <a href="#" title="Firebase">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/firebase/firebase-plain.svg" width="45" height="45" style="background:#1e293b; padding:12px; border-radius:50%; margin: 10px;" />
+  </a>
   <br>
-  <img src="https://img.shields.io/badge/SQL-90%25-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Firebase-85%25-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
-  <img src="https://img.shields.io/badge/Supabase-80%25-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" />
-  <br>
-  <img src="https://img.shields.io/badge/Git-90%25-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-90%25-181717?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/Vercel-85%25-000000?style=for-the-badge&logo=vercel&logoColor=white" />
+  <a href="#" title="Supabase">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/supabase/supabase-original.svg" width="45" height="45" style="background:#1e293b; padding:12px; border-radius:50%; margin: 10px;" />
+  </a>
+  <a href="#" title="Git">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="45" height="45" style="background:#1e293b; padding:12px; border-radius:50%; margin: 10px;" />
+  </a>
+  <a href="#" title="GitHub">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" width="45" height="45" style="background:#1e293b; padding:12px; border-radius:50%; margin: 10px; filter: invert(1);" />
+  </a>
+  <a href="#" title="Vercel">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vercel/vercel-original.svg" width="45" height="45" style="background:#1e293b; padding:12px; border-radius:50%; margin: 10px; filter: invert(1);" />
+  </a>
 </p>
 
 ---
@@ -127,29 +131,29 @@ ADDITIONAL & PROFESSIONAL SKILLS
   <tr>
     <td align="center" valign="top" width="50%">
       <h3 style="color: #a855f7; font-family: monospace;">ADDITIONAL</h3>
-      <p style="color: #8b5cf6; line-height: 1.8; font-family: monospace; font-weight: bold;">
-        MS EXCEL<br><br>
-        MS WORD<br><br>
-        MS POWERPOINT<br><br>
-        MS ACCESS<br><br>
-        TALLY PRIME<br><br>
-        INTERNET & EMAIL<br>HANDLING<br><br>
-        BASIC COMPUTER<br>KNOWLEDGE
+      <p align="left" style="line-height: 2.2;">
+        <img src="https://img.icons8.com/color/24/000000/ms-excel.png"/> <b>MS Excel</b><br>
+        <img src="https://img.icons8.com/color/24/000000/ms-word.png"/> <b>MS Word</b><br>
+        <img src="https://img.icons8.com/color/24/000000/ms-powerpoint.png"/> <b>MS PowerPoint</b><br>
+        <img src="https://img.icons8.com/color/24/000000/ms-access.png"/> <b>MS Access</b><br>
+        <img src="https://img.icons8.com/color/24/000000/tally.png"/> <b>Tally Prime</b><br>
+        <img src="https://img.icons8.com/color/24/000000/internet.png"/> <b>Internet & Email Handling</b><br>
+        <img src="https://img.icons8.com/color/24/000000/computer.png"/> <b>Basic Computer Knowledge</b>
       </p>
     </td>
     <td align="center" valign="top" width="50%">
       <h3 style="color: #a855f7; font-family: monospace;">PROFESSIONAL</h3>
-      <p style="color: #8b5cf6; line-height: 1.8; font-family: monospace; font-weight: bold;">
-        PROBLEM SOLVING<br><br>
-        CRITICAL THINKING<br><br>
-        ANALYTICAL THINKING<br><br>
-        COMMUNICATION SKILLS<br><br>
-        TEAMWORK &<br>COLLABORATION<br><br>
-        ADAPTABILITY<br><br>
-        QUICK LEARNING<br><br>
-        TIME MANAGEMENT<br><br>
-        CREATIVITY<br><br>
-        DECISION MAKING
+      <p align="left" style="line-height: 2.2;">
+        <img src="https://img.icons8.com/color/24/000000/brain.png"/> <b>Problem Solving</b><br>
+        <img src="https://img.icons8.com/color/24/000000/idea.png"/> <b>Critical Thinking</b><br>
+        <img src="https://img.icons8.com/color/24/000000/statistics.png"/> <b>Analytical Thinking</b><br>
+        <img src="https://img.icons8.com/color/24/000000/chat.png"/> <b>Communication Skills</b><br>
+        <img src="https://img.icons8.com/color/24/000000/group.png"/> <b>Teamwork & Collaboration</b><br>
+        <img src="https://img.icons8.com/color/24/000000/change.png"/> <b>Adaptability</b><br>
+        <img src="https://img.icons8.com/color/24/000000/lightning-bolt.png"/> <b>Quick Learning</b><br>
+        <img src="https://img.icons8.com/color/24/000000/clock.png"/> <b>Time Management</b><br>
+        <img src="https://img.icons8.com/color/24/000000/creative-commons.png"/> <b>Creativity</b><br>
+        <img src="https://img.icons8.com/color/24/000000/decision.png"/> <b>Decision Making</b>
       </p>
     </td>
   </tr>
@@ -170,36 +174,28 @@ Cloud & Integrations
 
 WHAT I'VE BEEN BUILDING
 
-SocialApp
-
+**SocialApp**
 A social networking application with user profiles, posts, media sharing, likes, comments, following, messaging, stories, and administrative management.
 
-All X World
-
+**All X World**
 A digital app store with application listings, downloads, ratings, likes, dislikes, and admin management.
 
-HMB
-
+**HMB**
 A personal and business financial management system for tracking expenses, profit distribution, savings, backups, and business finances.
 
-Tournament Manager
-
+**Tournament Manager**
 A tournament payout and record management system with custom calculations, monthly records, image attachments, and JSON exports.
 
-WebKit
-
+**WebKit**
 A collection of digital tools with a Firebase-powered tool management system.
 
-All X Gaming
-
+**All X Gaming**
 A gaming platform with game collections, categories, and dynamic game management.
 
-AI Chatbot Builder
-
+**AI Chatbot Builder**
 A platform for creating customized AI assistants with configurable instructions and AI integrations.
 
-MR Perfect
-
+**MR Perfect**
 A portfolio and client management platform featuring project showcases, dynamic pricing, AI assistance, and an administrative dashboard.
 
 ---
