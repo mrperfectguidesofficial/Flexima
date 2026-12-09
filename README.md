@@ -1,11 +1,6 @@
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0d0d1a&height=180&section=header&text=MR%20PERFECT&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=45&desc=Developer%20%7C%20Digital%20Creator&descAlignY=70&descSize=17" width="100%" />
 </p>
-
-<p align="center">
-  <b>Building Digital Products, Platforms & Creative Solutions.</b>
-</p>
-
 <p align="center">
   <a href="https://mrperfect.in">
     <img src="https://img.shields.io/badge/MR%20PERFECT-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" />
@@ -29,7 +24,7 @@
 
 ---
 
-ABOUT ME
+
 
 I'm a developer and digital creator working on web applications, digital platforms, automation tools, and technology-driven projects.
 
@@ -47,8 +42,9 @@ CORE SERVICES & FEATURES
 - **Games & Apps:** Custom Web Games, 2D & 3D Modeling, Java Pixel Projects, and Android App Development.
 
 ---
-
-TECH STACK
+<p align="center">
+  <b>TECH STACK</b>
+</p>
 
 Languages & Frontend
 
@@ -72,7 +68,10 @@ AI & Development Tools
 
 ---
 
-PROFICIENCY & SKILLS
+<p align="center">
+  <b>PROFICIENCY & SKILLS</b>
+</p>
+
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="35" height="35" style="background-color:#e2e8f0; padding:12px; border-radius:50%;" title="Python" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
@@ -91,7 +90,10 @@ PROFICIENCY & SKILLS
 
 ---
 
-ADDITIONAL & PROFESSIONAL SKILLS
+<p align="center">
+  <b>ADDITIONAL & PROFESSIONAL SKILLS</b>
+</p>
+
 
 <table align="center" style="border: none; width: 100%; max-width: 800px;">
   <tr>
@@ -126,8 +128,9 @@ ADDITIONAL & PROFESSIONAL SKILLS
 </table>
 
 ---
-
-CURRENTLY LEARNING
+<p align="center">
+  <b>CURRENTLY LEARNING</b>
+</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/DSA-4F46E5?style=for-the-badge" />
