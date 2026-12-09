@@ -1,6 +1,7 @@
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0d0d1a&height=180&section=header&text=MR%20PERFECT&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=45&desc=Developer%20%7C%20Digital%20Creator&descAlignY=70&descSize=17" width="100%" />
 </p>
+
 <p align="center">
   <a href="https://mrperfect.in">
     <img src="https://img.shields.io/badge/MR%20PERFECT-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" />
@@ -31,8 +32,9 @@ I'm a developer and digital creator working on web applications, digital platfor
 I build interactive websites, Firebase-powered applications, management systems, creative tools, and digital products using modern web technologies.
 
 ---
-
-CORE SERVICES & FEATURES
+<p align="center">
+  <b>CORE SERVICES & FEATURES</b>
+</p>
 
 - **Full-Stack Development:** Frontend, Backend & Database Architecture, Custom Functionalities, Unlimited Pages, and Full Web Applications.
 - **UI/UX & Dashboards:** Custom UI/UX Design, User & Admin Panels, Unlimited Custom Panels, Powerful Custom Dashboards, and Advanced Analytics.
@@ -131,7 +133,9 @@ AI & Development Tools
 <p align="center">
   <b>CURRENTLY LEARNING</b>
 </p>
-
+<p align="center">
+  <b>Aspiring AI Engineer | Python ~ Machine Learning & Deep Learning | DSA & AI Development 🔥</b>
+</p>
 <p align="center">
   <img src="https://img.shields.io/badge/DSA-4F46E5?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Numpy%20%26%20Pandas-0891B2?style=for-the-badge" />
@@ -175,10 +179,4 @@ AI & Development Tools
   <a href="mailto:mrperfectguide.in@gmail.com">
     <img src="https://img.shields.io/badge/mrperfectguide.in%40gmail.com-334155?style=flat-square&logo=gmail&logoColor=white" />
   </a>
-</p>
-
----
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0d0d1a&height=70&section=footer"/>
 </p>
