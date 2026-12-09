@@ -93,34 +93,19 @@ AI & Development Tools
 PROFICIENCY & SKILLS
 
 <p align="center">
-  <a href="#" title="Python">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="45" height="45" style="background:#1e293b; padding:12px; border-radius:50%; margin: 10px;" />
-  </a>
-  <a href="#" title="C++">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="45" height="45" style="background:#1e293b; padding:12px; border-radius:50%; margin: 10px;" />
-  </a>
-  <a href="#" title="JavaScript">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="45" height="45" style="background:#1e293b; padding:12px; border-radius:50%; margin: 10px;" />
-  </a>
-  <a href="#" title="SQL">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" width="45" height="45" style="background:#1e293b; padding:12px; border-radius:50%; margin: 10px;" />
-  </a>
-  <a href="#" title="Firebase">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/firebase/firebase-plain.svg" width="45" height="45" style="background:#1e293b; padding:12px; border-radius:50%; margin: 10px;" />
-  </a>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="35" height="35" style="background-color:#e2e8f0; padding:12px; border-radius:50%; margin: 15px;" title="Python" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="35" height="35" style="background-color:#e2e8f0; padding:12px; border-radius:50%; margin: 15px;" title="C++" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="35" height="35" style="background-color:#e2e8f0; padding:12px; border-radius:50%; margin: 15px;" title="JavaScript" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" width="35" height="35" style="background-color:#e2e8f0; padding:12px; border-radius:50%; margin: 15px;" title="SQL" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/firebase/firebase-plain.svg" width="35" height="35" style="background-color:#e2e8f0; padding:12px; border-radius:50%; margin: 15px;" title="Firebase" />
   <br>
-  <a href="#" title="Supabase">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/supabase/supabase-original.svg" width="45" height="45" style="background:#1e293b; padding:12px; border-radius:50%; margin: 10px;" />
-  </a>
-  <a href="#" title="Git">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="45" height="45" style="background:#1e293b; padding:12px; border-radius:50%; margin: 10px;" />
-  </a>
-  <a href="#" title="GitHub">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" width="45" height="45" style="background:#1e293b; padding:12px; border-radius:50%; margin: 10px; filter: invert(1);" />
-  </a>
-  <a href="#" title="Vercel">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vercel/vercel-original.svg" width="45" height="45" style="background:#1e293b; padding:12px; border-radius:50%; margin: 10px; filter: invert(1);" />
-  </a>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/supabase/supabase-original.svg" width="35" height="35" style="background-color:#e2e8f0; padding:12px; border-radius:50%; margin: 15px;" title="Supabase" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="35" height="35" style="background-color:#e2e8f0; padding:12px; border-radius:50%; margin: 15px;" title="Git" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" width="35" height="35" style="background-color:#e2e8f0; padding:12px; border-radius:50%; margin: 15px;" title="GitHub" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vercel/vercel-original.svg" width="35" height="35" style="background-color:#e2e8f0; padding:12px; border-radius:50%; margin: 15px;" title="Vercel" />
+  <br>
+  <img src="https://cdn.simpleicons.org/greensock/88CE02" width="35" height="35" style="background-color:#e2e8f0; padding:12px; border-radius:50%; margin: 15px;" title="GSAP" />
+  <img src="https://cdn.simpleicons.org/fastapi/009688" width="35" height="35" style="background-color:#e2e8f0; padding:12px; border-radius:50%; margin: 15px;" title="REST APIs" />
 </p>
 
 ---
@@ -136,7 +121,7 @@ ADDITIONAL & PROFESSIONAL SKILLS
         <img src="https://img.icons8.com/color/24/000000/ms-word.png"/> <b>MS Word</b><br>
         <img src="https://img.icons8.com/color/24/000000/ms-powerpoint.png"/> <b>MS PowerPoint</b><br>
         <img src="https://img.icons8.com/color/24/000000/ms-access.png"/> <b>MS Access</b><br>
-        <img src="https://img.icons8.com/color/24/000000/tally.png"/> <b>Tally Prime</b><br>
+        <img src="https://img.icons8.com/color/24/000000/accounting.png"/> <b>Tally Prime</b><br>
         <img src="https://img.icons8.com/color/24/000000/internet.png"/> <b>Internet & Email Handling</b><br>
         <img src="https://img.icons8.com/color/24/000000/computer.png"/> <b>Basic Computer Knowledge</b>
       </p>
@@ -153,11 +138,31 @@ ADDITIONAL & PROFESSIONAL SKILLS
         <img src="https://img.icons8.com/color/24/000000/lightning-bolt.png"/> <b>Quick Learning</b><br>
         <img src="https://img.icons8.com/color/24/000000/clock.png"/> <b>Time Management</b><br>
         <img src="https://img.icons8.com/color/24/000000/creative-commons.png"/> <b>Creativity</b><br>
-        <img src="https://img.icons8.com/color/24/000000/decision.png"/> <b>Decision Making</b>
+        <img src="https://img.icons8.com/color/24/000000/checkmark.png"/> <b>Decision Making</b>
       </p>
     </td>
   </tr>
 </table>
+
+---
+
+CURRENTLY LEARNING
+
+<p align="center">
+  <img src="https://img.shields.io/badge/DSA-4F46E5?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Numpy%20%26%20Pandas-0891B2?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Deep%20Learning-DB2777?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Machine%20Learning-EA580C?style=for-the-badge" />
+  <br>
+  <img src="https://img.shields.io/badge/Artificial%20Intelligence-8B5CF6?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/NLP-16A34A?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Generative%20AI-0A66C2?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/LLMs-E11D48?style=for-the-badge" />
+  <br>
+  <img src="https://img.shields.io/badge/Prompt%20Engineering-334155?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Data%20Analysis-475569?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/TensorFlow%20%2F%20PyTorch-FF6F00?style=for-the-badge" />
+</p>
 
 ---
 
